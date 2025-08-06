@@ -248,7 +248,6 @@
         (ok order-id)
     )
 )
-
 ;; Seller confirms order
 (define-public (confirm-order (order-id uint))
     (let (
