@@ -264,7 +264,6 @@
         (ok true)
     )
 )
-
 ;; Seller marks order as shipped
 (define-public (mark-shipped (order-id uint))
     (let (
