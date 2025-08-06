@@ -296,7 +296,6 @@
         (ok true)
     )
 )
-
 ;; Complete order and release escrow
 (define-public (complete-order (order-id uint) (rating uint))
     (let (
