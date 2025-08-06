@@ -280,7 +280,6 @@
         (ok true)
     )
 )
-
 ;; Buyer marks order as delivered
 (define-public (mark-delivered (order-id uint))
     (let (
