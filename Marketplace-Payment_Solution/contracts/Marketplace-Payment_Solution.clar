@@ -191,7 +191,6 @@
         (ok amount)
     )
 )
-
 ;; Withdraw funds from user balance
 (define-public (withdraw-funds (amount uint))
     (let ((current-balance (get-user-balance tx-sender)))
